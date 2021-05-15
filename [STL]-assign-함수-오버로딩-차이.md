@@ -1,6 +1,6 @@
 ## assign 함수 오버로딩 차이
 
-**std::deque<T,Allocator>::assign**
+**예: std::deque<T,Allocator>::assign**
 
 
 ```
