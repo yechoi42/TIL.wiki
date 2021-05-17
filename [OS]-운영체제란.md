@@ -19,7 +19,6 @@
 - to provide system services to application programs
 - to manage processes, resources, user interfaces and so on. 
 - a software that operates a computer system
-<br>
 - 컴퓨터에서 항상 실행되는 프로그램
 - 어플리케이션 프로그램에 시스템 서비스를 제공
 - 프로세스, 리소스, 유저 인터페이스 등을 관리
