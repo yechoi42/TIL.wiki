@@ -3,6 +3,25 @@
 ### computer란?
 - 정보를 처리하는 기계
 
+### 정보란?
+- 불확실성을 측정한 양적인 표현
+- 정보의 최소 단위는 bit(binary digit)
+
+### 컴퓨터가 정보를 처리하는 방식
+- 덧셈: 가산기
+- 뺄셈: 2의 보수 표현법
+- 곱셈, 나눗셈: 덧셈과 뺄셈의 반복
+- 실수 연산: 부동 소수점 표현법
+- 함수: GOTO
+
+### 컴퓨터의 특징
+1. 범용성(universality)
+- 만으로 모든 계산을 할 수 있다
+- 범용 컴퓨터: general-purpose computer
+2. 계산가능성(computability)
+- turing-computable: 튜링머신으로 계산 가능한 것
+- halting problem(정지 문제): 튜링머신으로 풀 수 없는 문제
+
 ### 앨런 튜링
 - 컴퓨터의 할아버지
 - 그 당시 제안 개념: Head, Tape, Turing Machines, Universal Turing Machines
