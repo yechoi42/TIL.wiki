@@ -1,4 +1,10 @@
 ### predicate
-조건자, bool 또는 정수값을 리턴하는 함수. 
-unary predicate: 하나의 인자를 받으면서 불값을 반환하는 경우
-binary predicate: 이항함수가 불값을 반환하는 경우
+조건자, bool 또는 정수값을 리턴하는 함수.
+
+- unary predicate: 하나의 인자를 받으면서 불값을 반환하는 경우
+- binary predicate: 이항함수가 불값을 반환하는 경우
+
+예시) `template< class UnaryPredicate > void remove_if( UnaryPredicate p );`
+: p(v)의 반환값은 bool이어야 하며, true일 경우 요소를 반환한다. value category에 관계없이 v를 변환해서는 안된다. 그러므로 인자로 T&도 받을 수 없다.
+
+출처: https://en.cppreference.com/w/cpp/container/list/remove 
