@@ -16,7 +16,7 @@
 
 ### 컴퓨터의 특징
 1. 범용성(universality)
-- 만으로 모든 계산을 할 수 있다
+- [NAND 게이트](https://m.blog.naver.com/tb_elec_engineer/221010474579)만으로 모든 계산을 할 수 있다
 - 범용 컴퓨터: general-purpose computer
 2. 계산가능성(computability)
 - turing-computable: 튜링머신으로 계산 가능한 것
