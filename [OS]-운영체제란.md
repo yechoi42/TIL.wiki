@@ -1,4 +1,4 @@
-> Operating System Concepts Chapter 1.1 ~ 1.
+> Operating System Concepts Chapter 0
 
 ### computer란?
 - 정보를 처리하는 기계
