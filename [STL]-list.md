@@ -10,6 +10,11 @@
 출처: https://en.cppreference.com/w/cpp/container/list/remove 
 <br>
 
+### assert 함수
+디버깅할 때 사용해볼 수 있을 듯
+
+출처: https://blockdmask.tistory.com/286
+
 ## list node 활용에 관한 글 
  다른 컨테이너에서는 요소를 직접 이동해야 하는 작업도 리스트는 링크만 재배치하여 아주 간단하게 빠른 속도로 수행할 수 있다. 리스트에는 링크 재배치의 장점을 살릴 수 있는 여러 가지 멤버 함수들이 준비되어 있다.
 출처: http://soen.kr/lecture/ccpp/cpp4/40-2-3.htm
